@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>The Underground Circus</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body class="player">
+  <div id="stage"></div>
+
+  <main id="lobby" class="player-lobby">
+    <form id="join" class="ticket" autocomplete="off">
+      <h1>The Underground Circus</h1>
+      <p id="made-by" class="made-by"></p>
+      <label for="code">Room code</label>
+      <input id="code" name="code" maxlength="4" required autocapitalize="characters" spellcheck="false">
+      <label for="name">Nickname</label>
+      <input id="name" name="name" maxlength="14" required spellcheck="false">
+      <p id="error" class="error" role="alert"></p>
+      <button class="primary" type="submit">Join the line</button>
+    </form>
+
+    <section id="waiting" class="ticket" hidden>
+      <p class="kicker">Room <span id="my-code"></span></p>
+      <h1>You're in line, <span id="my-name"></span></h1>
+      <p>The show starts when the host says so. Keep this tab open.</p>
+      <p class="sideways">Turn your phone sideways for a bigger picture.</p>
+      <h2><span id="count">0</span> in line</h2>
+      <ul id="players" class="player-list"></ul>
+      <button id="leave" type="button" class="quiet">Leave the line</button>
+    </section>
+  </main>
+
+  <div class="frame passthrough dinner-frame">
+    <section id="dinner" class="dinner" hidden>
+      <p id="speech" class="speech"><b></b><span></span><span class="unsaid" aria-hidden="true"></span></p>
+      <div id="timer" class="timer"><i></i></div>
+      <ol id="choices" class="choices"></ol>
+      <p id="his-words" class="his-words" role="status"></p>
+    </section>
+  </div>
+
+  <div id="touch" class="touch" hidden>
+    <div id="stick" class="stick" aria-label="Move"><i></i></div>
+    <button id="swing" class="swing" type="button">Swing</button>
+  </div>
+
+  <section id="caption" class="caption" hidden>
+    <p></p>
+    <cite></cite>
+  </section>
+
+  <button id="sound" class="sound" type="button"></button>
+
+  <p id="banner" class="banner" role="status" hidden></p>
+
+  <script src="/vendor/phaser.min.js"></script>
+  <script src="/socket.io/socket.io.js"></script>
+  <script type="module" src="/js/player.js"></script>
+</body>
+</html>

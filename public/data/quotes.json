@@ -1,0 +1,131 @@
+{
+  "credits": {
+    "madeBy": "Vibe coded by Nick"
+  },
+  "worksCited": {
+    "author": "Dostoevsky, Fyodor",
+    "title": "Notes from Underground",
+    "translators": "Richard Pevear and Larissa Volokhonsky",
+    "publisher": "Vintage Classics",
+    "year": "1994"
+  },
+  "quotes": [
+    {
+      "id": "slot1",
+      "text": "I am a sick man... I am a wicked man",
+      "part": "I",
+      "chapter": 1,
+      "page": "3",
+      "useIn": "Phase 1, scene 1",
+      "note": "The line: inner monologue while he stands apart from the cheerful clowns"
+    },
+    {
+      "id": "slot2",
+      "text": "Impossibility–meaning a stone wall?",
+      "part": "I",
+      "chapter": 3,
+      "page": "13",
+      "useIn": "Phase 1, scene 2",
+      "note": "The bad clowns: he watches Society judge the ring through the tent flap"
+    },
+    {
+      "id": "slot3",
+      "text": "I had been treated like a fly.",
+      "part": "II",
+      "chapter": 1,
+      "page": "50",
+      "useIn": "Phase 1, scene 3 (first text box)",
+      "note": "Into the ring: the officer moves him aside like furniture"
+    },
+    {
+      "id": "slot4",
+      "text": "I was a coward and a slave.",
+      "part": "II",
+      "chapter": 1,
+      "page": "45",
+      "useIn": "Phase 1, scene 3 (second text box)",
+      "note": "Into the ring: he refuses to step aside, then the crowd turns"
+    },
+    {
+      "id": "slot5",
+      "text": "There is also pleasure in a toothache",
+      "part": "I",
+      "chapter": 4,
+      "page": "14",
+      "useIn": "Phase 1, scene 4",
+      "note": "Barely out alive: laughing weakly in the wet snow"
+    },
+    {
+      "id": "slot6",
+      "text": "I have merely carried to an extreme in my life what you have not dared to carry even halfway",
+      "part": "II",
+      "chapter": 10,
+      "page": "131",
+      "useIn": "Phase 1, scene 5 (closing line)",
+      "note": "What he tells the young clown"
+    },
+    {
+      "id": "slot7",
+      "text": "let it be known to you that I hate phrases, phrase-mongers, and tight-fitting waists",
+      "part": "II",
+      "chapter": 4,
+      "page": "78",
+      "useIn": "Phase 2, round 4",
+      "note": "His toast"
+    },
+    {
+      "id": "slot8",
+      "text": "They all dropped me, and I sat crushed and annihilated.",
+      "part": "II",
+      "chapter": 4,
+      "page": "76",
+      "useIn": "Phase 2, round 6 (shown after the answer)",
+      "note": "What he is left with when they go"
+    },
+    {
+      "id": "slot9",
+      "text": "I had patience enough to pace like that, right in front of them, from eight o'clock to eleven",
+      "part": "II",
+      "chapter": 4,
+      "page": "80",
+      "useIn": "Phase 2, round 5 (no normal answer)",
+      "note": "Pacing while they ignore him. CHECK PAGE: the page number was only partly visible in the photo."
+    },
+    {
+      "id": "slot10",
+      "text": "to be overly conscious is a sickness, a real, full-blown sickness.",
+      "part": "I",
+      "chapter": 2,
+      "page": "6",
+      "useIn": "Phase 2, round 1",
+      "note": "Overthinking the hour he spent waiting"
+    },
+    {
+      "id": "slot11",
+      "text": "One's own free and voluntary wanting, one's own caprice, however wild",
+      "part": "I",
+      "chapter": 7,
+      "page": "26",
+      "useIn": "Phase 2, round 3",
+      "note": "Why he came at all"
+    },
+    {
+      "id": "slot12",
+      "text": "two times two is five is sometimes also a most charming little thing.",
+      "part": "I",
+      "chapter": 9,
+      "page": "34",
+      "useIn": "Phase 2, round 2",
+      "note": "On his salary and the sums. CHECK PAGE: the page number was cut off in the photo."
+    },
+    {
+      "id": "slot13",
+      "text": "You believe in a crystal edifice, forever indestructible",
+      "part": "I",
+      "chapter": 10,
+      "page": "35",
+      "useIn": "Phase 3, ending",
+      "note": "The ironic reveal: Society rebuilds itself. CHECK PAGE: the page number was cut off in the photo."
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Host · The Underground Circus</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body class="host">
+  <div id="stage"></div>
+
+  <main id="lobby" class="frame host-lobby">
+    <h1>The Underground Circus</h1>
+    <p id="made-by" class="made-by"></p>
+    <p class="join-at">Go to <strong id="join-url"></strong> and enter</p>
+    <p class="code" id="code" aria-live="polite">····</p>
+    <h2><span id="count">0</span> in line <small>of <span id="max">16</span></small></h2>
+    <ul id="players" class="host-players"></ul>
+    <div class="host-actions">
+      <button id="start" class="primary" disabled>Start the show</button>
+      <p id="quotes-note" class="note" hidden></p>
+    </div>
+  </main>
+
+  <div class="frame passthrough dinner-frame">
+    <section id="dinner" class="dinner" hidden>
+      <p id="speech" class="speech"><b></b><span></span><span class="unsaid" aria-hidden="true"></span></p>
+      <div id="timer" class="timer"><i></i></div>
+      <ol id="choices" class="choices"></ol>
+      <p id="his-words" class="his-words" role="status"></p>
+    </section>
+  </div>
+
+  <div class="frame passthrough">
+    <button id="sound" class="sound" type="button"></button>
+    <div id="controls" class="controls" hidden>
+      <span id="phase-name"></span>
+      <span id="phase-clock" class="clock"></span>
+      <button id="next">Skip</button>
+    </div>
+  </div>
+
+  <p id="banner" class="banner" role="status" hidden></p>
+
+  <script src="/vendor/phaser.min.js"></script>
+  <script src="/socket.io/socket.io.js"></script>
+  <script type="module" src="/js/host.js"></script>
+</body>
+</html>

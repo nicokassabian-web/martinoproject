@@ -1,0 +1,73 @@
+{
+  "about": "Every line here was written for this game, not by Dostoevsky. Real quotes are never typed here: an option with a \"quote\" loads its text from quotes.json.",
+  "intro": "A farewell dinner for Zverkov. All you have to do is give the normal answer.",
+  "outro": "The dinner is over.",
+  "rounds": [
+    {
+      "speaker": "Simonov",
+      "line": "You've been here since five? We moved it to six. What did you do with yourself for an hour?",
+      "quote": "slot10",
+      "options": [
+        { "normal": true, "text": "I read the menu. It's good to see you all." },
+        { "impulse": "Overthinking", "quote": "slot10" },
+        { "impulse": "Defensive", "text": "I preferred it. The company was better." },
+        { "impulse": "Spiteful", "text": "I counted the candles and resented each of you in turn." }
+      ]
+    },
+    {
+      "speaker": "Zverkov",
+      "line": "And how do you get by in that office of yours? On such a salary, I can't make the sums add up.",
+      "quote": "slot12",
+      "options": [
+        { "normal": true, "text": "I manage, thank you. Tell us about your new post." },
+        { "impulse": "Overthinking", "quote": "slot12" },
+        { "impulse": "Defensive", "text": "I'm not hungry anyway. I ate last week." },
+        { "impulse": "Insulting", "text": "Is this a dinner or an audit?" }
+      ]
+    },
+    {
+      "speaker": "Trudolyubov",
+      "line": "Frankly, nobody expected you to come. Why did you?",
+      "quote": "slot11",
+      "options": [
+        { "normal": true, "text": "To wish Zverkov well. I'm glad I came." },
+        { "impulse": "Overthinking", "quote": "slot11" },
+        { "impulse": "Spiteful", "text": "Because you didn't want me to." },
+        { "impulse": "Defensive", "text": "I asked myself that on every step of the stairs." }
+      ]
+    },
+    {
+      "speaker": "Ferfichkin",
+      "line": "A toast to Zverkov! Go on, let the philosopher say a few words.",
+      "quote": "slot7",
+      "options": [
+        { "normal": true, "text": "To Zverkov. Safe travels, and good luck." },
+        { "impulse": "Insulting", "quote": "slot7" },
+        { "impulse": "Spiteful", "text": "I'll drink to whoever leaves first." },
+        { "impulse": "Overthinking", "text": "I have prepared eleven pages. Please sit." }
+      ]
+    },
+    {
+      "speaker": "",
+      "line": "They take the wine to the sofa. Nobody invites you. What do you do?",
+      "quote": "slot9",
+      "options": [
+        { "impulse": "Spiteful", "quote": "slot9" },
+        { "impulse": "Insulting", "text": "I stamp my boots so they have to look up." },
+        { "impulse": "Defensive", "text": "I announce that I'm leaving. I stay." },
+        { "impulse": "Overthinking", "text": "I laugh loudly at a joke nobody made." }
+      ]
+    },
+    {
+      "speaker": "Zverkov",
+      "line": "Well, gentlemen, it's late. Shall we move on? Goodnight to… everyone.",
+      "quote": "slot8",
+      "options": [
+        { "normal": true, "text": "Goodnight, Zverkov. Thank you for having me." },
+        { "impulse": "Spiteful", "text": "I forgive you all. I expect a letter about it." },
+        { "impulse": "Defensive", "text": "I was leaving first. Everyone saw me leaving first." },
+        { "impulse": "Insulting", "text": "I demand a duel. Tomorrow. After lunch." }
+      ]
+    }
+  ]
+}

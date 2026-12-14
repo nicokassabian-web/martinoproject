@@ -1,0 +1,9 @@
+# Lets Render set itself up from this repository (New > Blueprint).
+services:
+  - type: web
+    name: underground-circus
+    runtime: node
+    plan: free
+    buildCommand: npm install
+    startCommand: npm start
+    healthCheckPath: /healthz
